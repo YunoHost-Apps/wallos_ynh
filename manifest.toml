@@ -7,7 +7,7 @@ name = "Wallos"
 description.en = "Personal Subscription Tracker"
 description.fr = "Outil de suivi d'abonnement personnel"
 
-version = "6.1.1~ynh1"
+version = "6.2.0~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -46,8 +46,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/ellite/Wallos/archive/refs/tags/v6.1.1.tar.gz"
-    sha256 = "b7d00649eb0644e800383d393636f74664629c3ea4987cd56c92922500cde36e"
+    url = "https://github.com/ellite/Wallos/archive/refs/tags/v6.2.0.tar.gz"
+    sha256 = "59978e04e5ce55937c08cee43aaa7217c544a5dd2a941d4381ca4f89223c18f2"
 
     autoupdate.strategy = "latest_github_tag"
 
